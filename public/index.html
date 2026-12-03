@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="format-detection" content="telephone=no">
+<title>نقش | NAQSH — دار الحجاب الفاخر</title>
+<meta name="description" content="نقش — دار حجاب فاخرة. شيفون، قطن، ودفء الشتاء بقصّات راقية وتفاصيل مصنوعة بعناية.">
+<meta property="og:title" content="نقش | NAQSH">
+<meta property="og:description" content="دار الحجاب الفاخر">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/aref-ruqaa-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="sr-only" href="#main">تخطي إلى المحتوى</a>
+<div class="announce" id="announce">شحن لجميع المحافظات<span class="dot"></span>الدفع عند الاستلام</div>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <div class="header__start">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة">
+        <svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg>
+      </button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية"></nav>
+    </div>
+    <a href="/" class="brand" id="brand" aria-label="نقش — الرئيسية"></a>
+    <div class="header__end">
+      <a href="/shop" class="icon-btn" aria-label="المتجر">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </a>
+      <button class="icon-btn" id="cartBtn" aria-label="السلة">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-count" id="cartCount"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__top">
+    <span class="latin">Maison Naqsh</span>
+    <button class="icon-btn" id="menuClose" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <div class="menu__links" id="menuLinks"></div>
+  <div class="menu__foot" id="menuFoot"></div>
+</div>
+
+<main id="main"></main>
+
+<footer class="footer" id="footer"></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سلة التسوق" aria-hidden="true">
+  <div class="drawer__head">
+    <h2>سلّتكِ</h2>
+    <button class="icon-btn" id="drawerClose" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot"></div>
+</aside>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="icon-btn" id="lbClose" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <img alt="" id="lbImg">
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/js/common.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
